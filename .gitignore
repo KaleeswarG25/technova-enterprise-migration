@@ -1,0 +1,13 @@
+﻿.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.idea/
+.vscode/
+.DS_Store
+
+storage/invoices/*
+!storage/invoices/.gitkeep
