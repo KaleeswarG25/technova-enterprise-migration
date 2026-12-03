@@ -11,3 +11,6 @@ venv/
 
 storage/invoices/*
 !storage/invoices/.gitkeep
+# Database backups
+technova-onprem-backup.sql
+*.sql.gz
